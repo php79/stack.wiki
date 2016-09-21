@@ -7,3 +7,4 @@
 
 - [php fpm pool 분리](php-fpm-pool-split)
 
+- 로그/세션 등의 기본 디렉토리도 별도 정의 #6 #12
