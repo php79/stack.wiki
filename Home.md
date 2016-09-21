@@ -7,4 +7,12 @@
 
 - [php fpm pool 분리](php-fpm-pool-split)
 
-- 로그/세션 등의 기본 디렉토리도 별도 정의 https://github.com/php79/stack/issues/6 https://github.com/php79/stack/issues/12
+- 로그/세션 등의 기본 디렉토리도 별도 정의 필요.
+ - https://github.com/php79/stack/issues/6 
+ - https://github.com/php79/stack/issues/12
+
+- 지원 범위를 간소화시킴
+ - PHP 5.6 이상만 지원 고민
+ - public 디렉토리와 웹에서 접근할 수 없는 디렉토리가 분리되지 않은 솔루션들 자동 설치 제외 고민
+  - 그러나 phpMyAdmin 은 필요함.
+
