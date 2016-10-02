@@ -1,6 +1,12 @@
 # php79 stack 개발 위키
 
-## TODO:
+### yum 업데이트시 주의사항
+
+
+
+### 개발시 참고자료
+
+- Bash Shell Script - https://www.gitbook.com/book/mug896/shell-script/details
 
 
 ### v2.0
