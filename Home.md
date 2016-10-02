@@ -11,6 +11,8 @@
 
 ### TODO: v2.0
 
+- 컨테이너 기반 가상화(Docker) 고려
+
 - [php fpm pool 분리](php-fpm-pool-split)
 
 - 로그/세션 등의 기본 디렉토리도 별도 정의 필요.
