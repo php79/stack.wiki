@@ -2,11 +2,16 @@
 
 ### yum 업데이트시 주의사항
 
+- TODO: apache-to-nobody.sh
 
 
 ### 개발시 참고자료
 
 - Bash Shell Script - https://www.gitbook.com/book/mug896/shell-script/details
+
+- Windows 환경에서 개발시, sh 파일에 퍼미션 지정하기
+ - `git update-index --chmod=+x apache-to-nobody.sh`
+ - http://blog.lesc.se/2011/11/how-to-change-file-premissions-in-git.html
 
 
 ### TODO: v2.0
