@@ -9,7 +9,7 @@
 
 - Bash Shell Script - https://www.gitbook.com/book/mug896/shell-script/details
 
-- Windows 환경에서 개발시, sh 파일에 퍼미션 지정하기
+- Windows 환경에서 개발시, sh 파일에 실행 권한 부여하기
  - `git update-index --chmod=+x apache-to-nobody.sh`
  - http://blog.lesc.se/2011/11/how-to-change-file-premissions-in-git.html
 
