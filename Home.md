@@ -21,8 +21,9 @@
 
 - Windows 환경에서 개발시, sh 파일에 실행 권한 부여하기
  - `git update-index --chmod=+x apache-to-nobody.sh`
- - http://blog.lesc.se/2011/11/how-to-change-file-premissions-in-git.html
-
+  - http://blog.lesc.se/2011/11/how-to-change-file-premissions-in-git.html
+ - `git commit -m "실행 권한 부여"`
+  - Windows + PhpStorm 조합에선 퍼미션 변경 내역으로 커밋이 안되므로, cli 실행
 
 ### TODO: v2.0
 
