@@ -9,7 +9,7 @@
 - Bash Shell Script - https://www.gitbook.com/book/mug896/shell-script/details
 
 
-### v2.0
+### TODO: v2.0
 
 - [php fpm pool 분리](php-fpm-pool-split)
 
