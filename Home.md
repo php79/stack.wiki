@@ -2,7 +2,17 @@
 
 ### yum 업데이트시 주의사항
 
-- TODO: apache-to-nobody.sh
+-  yum update 를 통해 php-fpm 이 업데이트된 후, 기본 로그/세션 디렉토리가 apache 로 변경됩니다.
+
+- 따라서 아래 스크립트를 통해 apache 를 nobody 로 일괄 변경해주시면 됩니다.
+
+```
+/root/stack/apache-to-nobody.sh 
+```
+
+> 변경 대상이 없다면 `변경 대상이 없으므로 중단합니다.`메시지만 출력됩니다.  따라서 중복 실행해도 무관합니다.
+
+> 참고) https://github.com/php79/stack/issues/12#issuecomment-250951226
 
 
 ### 개발시 참고자료
