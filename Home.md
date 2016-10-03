@@ -15,6 +15,12 @@
 > 참고) https://github.com/php79/stack/issues/12#issuecomment-250951226
 
 
+### 알려진 호환성 이슈
+
+- MariaDB 설치시 `chown: 잘못된 사용자: `mysql'` 에러 발생시 로그가 남지 않는 현상 - https://github.com/php79/stack/issues/14
+
+
+
 ### 개발시 참고자료
 
 - Bash Shell Script - https://www.gitbook.com/book/mug896/shell-script/details
