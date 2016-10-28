@@ -1,5 +1,14 @@
 # php79 stack 개발 위키
 
+### stack 업데이트 안내
+
+- stack 소스를 최신으로 업데이트합니다.
+
+```
+cd /root/stack \
+&& ./self-update.sh
+```
+
 ### yum 업데이트시 주의사항
 
 -  yum update 를 통해 php-fpm 이 업데이트된 후, 기본 로그/세션 디렉토리가 apache 로 변경됩니다.
