@@ -24,6 +24,10 @@ cd /root/stack \
 > 참고) https://github.com/php79/stack/issues/12#issuecomment-250951226
 
 
+### php-fpm 설정 파일 위치
+
+- https://github.com/php79/stack/issues/21#issuecomment-262121561
+
 ### 알려진 호환성 이슈
 
 - MariaDB 설치시 `chown: 잘못된 사용자: `mysql'` 에러 발생시 로그가 남지 않는 현상 - https://github.com/php79/stack/issues/14
