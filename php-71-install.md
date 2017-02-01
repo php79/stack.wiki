@@ -75,4 +75,4 @@ tcp        0      0 127.0.0.1:9071              0.0.0.0:*                   LIST
 ```
 
 
-> 관련 이슈 : https://github.com/php79/stack/issues/27
+> 관련 이슈 : https://github.com/php79/stack/issues/23, https://github.com/php79/stack/issues/27
