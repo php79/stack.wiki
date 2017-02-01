@@ -1,5 +1,7 @@
 # php79 stack 개발 위키
 
+### [PHP 7.1 설치 안내](php-71-install)
+
 ### stack 업데이트 안내
 
 - stack 소스를 최신으로 업데이트합니다.
