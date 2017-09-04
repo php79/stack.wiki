@@ -30,6 +30,25 @@ cd /root/stack \
 
 - https://github.com/php79/stack/issues/21#issuecomment-262121561
 
+
+### CentOS 7 + PHP 5.3 (compile) 환경에서 mssql 확장 모듈 설치
+
+- mssql 확장 모듈 설치 - https://github.com/php79/stack/issues/33#issuecomment-326847012
+
+> CentOS 7 + PHP 5.3 구성만 compile 설치되어 있습니다.  나머지 PHP 버전들은 yum 패키지로 구성되므로 반드시 아래 패키지로 설치해주세요.
+
+```
+php54-php-mssql.x86_64 : MSSQL database module for PHP
+php55-php-mssql.x86_64 : MSSQL database module for PHP
+php56-php-mssql.x86_64 : MSSQL database module for PHP
+php70-php-sqlsrv.x86_64 : Microsoft Drivers for PHP for SQL Server
+php71-php-sqlsrv.x86_64 : Microsoft Drivers for PHP for SQL Server
+php72-php-sqlsrv.x86_64 : Microsoft Drivers for PHP for SQL Server
+
+ex) yum install php70-php-sqlsrv
+```
+
+
 ### 알려진 호환성 이슈
 
 - MariaDB 설치시 `chown: 잘못된 사용자: `mysql'` 에러 발생시 로그가 남지 않는 현상 - https://github.com/php79/stack/issues/14
