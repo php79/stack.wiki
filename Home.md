@@ -1,5 +1,7 @@
 # php79 stack 개발 위키
 
+### [변경 내역](https://github.com/php79/stack/blob/master/CHANGELOG.md)
+
 ### [PHP 7.1 설치 안내](php-71-install)
 
 ### stack 업데이트 안내
