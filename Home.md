@@ -53,7 +53,15 @@ ex) yum install php70-php-sqlsrv
 
 - MariaDB 설치시 `chown: 잘못된 사용자: `mysql'` 에러 발생시 로그가 남지 않는 현상 - https://github.com/php79/stack/issues/14
 
+### 개발 버전 적용 안내
 
+개발 버전으로 서버를 업데이트하려면 다음처럼 git pull 에서 브랜치를 정의해주시면 됩니다.
+
+```
+cd /root/stack/ && git pull origin develop
+```
+
+> 제가 운영중인 서버엔 개발 브랜치를 적용해두었고요. 테스트후 문제없다고 예상되면 정식 배포(master branch)하고 있습니다.
 
 ### 개발시 참고자료
 
