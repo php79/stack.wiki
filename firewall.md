@@ -126,6 +126,7 @@ firewall-cmd --reload && firewall-cmd --list-all
 
 ## CentOS 6 + iptables
 
+https://www.php79.com/59
 
 ---
 
