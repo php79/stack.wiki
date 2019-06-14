@@ -3,6 +3,7 @@
 ### [변경 내역](https://github.com/php79/stack/blob/master/CHANGELOG.md)
 
 ### [PHP 7.1 설치 안내](php-71-install)
+> PHP 7.2, 7.3 도 동일하며 문서내에 버전명만 바꿔서 생각하시면 됩니다.
 
 ### [MariaDB 10.1 -> 10.3 upgrade](https://github.com/php79/stack/issues/48#issuecomment-502039804)
 
