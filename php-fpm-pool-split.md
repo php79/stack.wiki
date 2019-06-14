@@ -31,6 +31,8 @@ php 버전 당 기본 www pool 만 제공중.
 
 ;listen = 127.0.0.1:9053
 listen = /var/run/php-fpm/site1.sock
+listen.owner = nobody
+listen.group = nobody
 php_admin_value[upload_tmp_dir] = /home/site1/tmp
 php_admin_value[session.save_path] = /home/site1/session
 php_admin_value[open_basedir] = /home/site1
