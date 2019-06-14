@@ -45,7 +45,7 @@ Example:
 
 ## SSL 인증서 발급 - 기존 사이트
 
-- `./ssl-install.sh` 명령으로 이미 만들어진 기존 사이트에 SSL 인증서 발급 및 nginx SSL 설정 추가를 할 수 있습니다.
+- `./ssl-install.sh` 명령으로 이미 만들어진 기존 사이트에 SSL 인증서 발급 및 nginx SSL 설정을 추가할 수 있습니다.
 
 ```
 ### Let's Encrypt SSL 인증서 발급 순서는 다음과 같습니다. ###
