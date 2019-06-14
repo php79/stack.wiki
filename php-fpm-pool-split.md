@@ -56,3 +56,9 @@ php_admin_value[error_log] = /home/site1/logs/php-fpm-error.log
 - 현재 0.9.9 버전과 구조가 많이 달라지므로, 신규 변경과 이미 설치된 서버의 호환성 유지에 적지 않은 고민 필요.
 
 - php-fpm pool 단위로 프로세스가 실행되어, 사이트수 증가시 메모리 자원 사용률이 높아짐.  다만 실 서버에서는 기본 메모리가 4~8GB에 달하고, 메모리 가격이 매우 저렴한 점을 고려하면, 효용성으로 커버 가능할 것으로 예상.  가상 머신 512 ram 에서 쾌적하게 돌아가야 하는 등의 제약은 실 업무와 거리가 멀기 때문에 고려하지 않도록 함.
+
+
+---
+
+# 참고
+- [info] php 72로 업글했을 때 나오는 permission error 대응 https://github.com/php79/stack/issues/44
