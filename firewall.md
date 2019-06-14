@@ -4,7 +4,7 @@
 
 
 
-## CentOS 7 + firewalld (iptables 기반 방화벽 관리툴)
+## CentOS 7 + firewalld
 
 
 ### 방화벽 실행 여부 
@@ -28,7 +28,8 @@ Jun 14 18:27:18 localhost.localdomain systemd[1]: Started firewalld - dynamic fi
 > `Active: inactive (dead)`이면 시작되지 않았으니, 시작해주세요.   `systemctl start firewalld`
 
 
-### 방화벽 룰셋
+### 방화벽 룰셋 확인
+
 
 - 설치 직후 SSH 22 포트만 열린 상태
 
@@ -47,7 +48,11 @@ public (active)
   source-ports: 
   icmp-blocks: 
   rich rules: 
+```
 
+- 기존 iptables 명령으로도 룰셋 확인 가능
+
+```
 # iptables -L -n|grep ACCEPT
 Chain INPUT (policy ACCEPT)
 ACCEPT     all  --  0.0.0.0/0            0.0.0.0/0            ctstate RELATED,ESTABLISHED
@@ -60,6 +65,11 @@ ACCEPT     icmp --  0.0.0.0/0            0.0.0.0/0
 ACCEPT     icmp --  0.0.0.0/0            0.0.0.0/0           
 ACCEPT     tcp  --  0.0.0.0/0            0.0.0.0/0            tcp dpt:22 ctstate NEW
 ```
+
+> firewalld 는 iptables 기반 방화벽 관리툴입니다.  설정 파일 - /etc/firewalld/zones/public.xml
+
+### 방화벽 룰셋 변경
+
 
 - 웹서비스 등 모든 출발지에서 허용
 
