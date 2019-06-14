@@ -4,6 +4,8 @@
 
 ### [PHP 7.1 설치 안내](php-71-install)
 
+### [MariaDB 10.1 -> 10.3 upgrade](https://github.com/php79/stack/issues/48#issuecomment-502039804)
+
 ### stack 업데이트 안내
 
 - stack 소스를 최신으로 업데이트합니다.
