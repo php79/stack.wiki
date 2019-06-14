@@ -109,3 +109,52 @@ certbot-auto certificates
     Certificate Path: /etc/letsencrypt/live/ssl-stable.php79.net/fullchain.pem
     Private Key Path: /etc/letsencrypt/live/ssl-stable.php79.net/privkey.pem
 ```
+
+
+## https 자동 안내
+
+- http 주소로 접속시 https 로 자동 이동 됩니다.  이 기능을 사용하지 않으려면 nginx 설정에서 다음 항목을 주석처리(#)하면 됩니다.
+
+```
+vi /etc/nginx/conf.d/ssl-stable.conf
+
+    # Force https
+    if ($scheme != "https") {
+        return 301 https://$host$request_uri;
+    }
+```
+
+
+
+## SSL 보안 수준 변경
+
+> SSL 보안 수준은 [Mozilla SSL Configuration Generator](https://mozilla.github.io/server-side-tls/ssl-config-generator/) 의 3가지 옵션을 사용하였습니다.
+
+### stable - 기본값(권장)
+
+> 데모 - https://ssl-stable.php79.net/
+
+
+### legacy - WindowX XP IE6, Java 6 등 하위 호환성 필요시 선택
+
+> 데모 - https://ssl-legacy.php79.net/
+
+### stable -> legacy 변경 방법
+
+- nginx 설정에서 include 파일명만 변경해주면 됩니다.
+```
+vi /etc/nginx/conf.d/ssl-stable.conf
+
+  #include /etc/letsencrypt/php79/ssl-stable.conf;
+  include /etc/letsencrypt/php79/ssl-legacy.conf;
+```
+
+### modern - 최신 기기만 지원
+
+> 데모 - https://ssl-modern.php79.net/
+
+
+
+
+
+
