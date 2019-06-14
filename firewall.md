@@ -71,7 +71,7 @@ ACCEPT     tcp  --  0.0.0.0/0            0.0.0.0/0            tcp dpt:22 ctstate
 ### 방화벽 룰셋 변경
 
 
-- 웹서비스 등 모든 출발지에서 허용
+- 웹서비스 등 포트는 모든 출발지에서 허용
 
 ```
 # HTTP
@@ -83,12 +83,19 @@ firewall-cmd --permanent --zone=public --add-port=443/tcp
 # DNS Server (자체 네임서버를 운영중인 경우만, 캐싱 서버를 외부로만 나가므로 허용 불필요)
 #firewall-cmd --permanent --zone=public --add-port=53/tcp
 #firewall-cmd --permanent --zone=public --add-port=53/udp
+
+# 허용된 포트 삭제 (--remove-port)
+#firewall-cmd --permanent --zone=public --remove-port=53/tcp
 ```
 
-- 디비서버가 웹서버와 분리된 경우, 웹서버(192.168.0.100) 출발지에서 디비 포트(3306) 허용
+- 디비서버가 웹서버와 분리된 경우, 웹서버 출발지에서 디비 포트 허용
 
 ```
+# Web(192.168.0.100) -> DB(3306 port)
 firewall-cmd --permanent --zone=public --add-rich-rule="rule family="ipv4" source address=192.168.0.100 port protocol=tcp port=3306 accept"
+
+# 허용된 출발지와 포트 삭제
+#firewall-cmd --permanent --zone=public --remove-rich-rule="rule family="ipv4" source address=192.168.0.100 port protocol=tcp port=3306 accept"
 ```
 
 - 관리자나 내부 출발지에서 모든 포트 허용
@@ -99,6 +106,9 @@ firewall-cmd --permanent --zone=public --add-source=192.168.0.0/24
 
 # 1개 IP
 firewall-cmd --permanent --zone=public --add-source=192.168.0.200/32
+
+# 허용된 IP 삭제
+#firewall-cmd --permanent --zone=public --remove-source=192.168.0.200/32
 ```
 
 
@@ -109,6 +119,7 @@ firewall-cmd --permanent --zone=public --add-source=192.168.0.200/32
 firewall-cmd --reload && firewall-cmd --list-all  
 ```
 
+> `--reload` 옵션은 기존 연결을 유지하면서 적용.  `--complete-reload` 옵션은 기존 연결 끊고 재시작
 
 ---
 
