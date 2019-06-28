@@ -111,6 +111,15 @@ firewall-cmd --permanent --zone=public --add-source=192.168.0.200/32
 #firewall-cmd --permanent --zone=public --remove-source=192.168.0.200/32
 ```
 
+- 서비스명으로 포트 허용
+
+```
+# smaba 서비스 허용
+firewall-cmd --permanent --zone=public --add-service=samba
+
+# smaba 서비스 삭제
+#firewall-cmd --permanent --zone=public --remove-service=samba
+```
 
 
 - 변경된 방화벽 룰셋 적용, 룰셋 확인
