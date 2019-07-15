@@ -162,7 +162,9 @@ vi /etc/nginx/conf.d/ssl-stable.conf
 > 데모 - https://ssl-modern.php79.net/
 
 
+## 문제 해결
 
+- 서브 도메인 추가 및 와일드 카드 관련 https://github.com/php79/stack/issues/57
 
 
 
