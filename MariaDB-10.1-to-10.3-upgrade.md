@@ -57,3 +57,20 @@ systemctl restart mariadb && systemctl status mariadb
 ```
 
 > 현재까진 기존 데이터로 잘 업그레이드되며 특이사항이 없었습니다.
+
+
+---
+
+
+# 에러
+
+## Replication 사용시 slave 에서 데이터를 가져오지 못하는 문제 발생
+
+원인은 /etc/my.cnf.d/my-innodb-heavy-4G.cnf 파일의 `innodb_thread_concurrency = 16` 설정 때문이므로, 기존 버전의 설정을 사용하지 않도록 파일명뒤에 .notuse 를 덧 붙임.
+
+```
+cd /etc/my.cnf.d
+mv my-innodb-heavy-4G.cnf my-innodb-heavy-4G.cnf.notuse
+```
+
+`log-bin=mysql-bin` 항목 등은 필요시 z-php79.conf 파일에서 선언
