@@ -28,11 +28,14 @@ sed -i 's/10.1/10.3/g' /etc/yum.repos.d/MariaDB.repo
 yum install MariaDB-server MariaDB-client MariaDB-common MariaDB-compat MariaDB-shared
 ```
 
-- 10.3 에서 사라진 옵션 제거
+- 10.3 에서 호환되지 않는 설정 파일 제거
 
 ```
 # [ERROR] /usr/sbin/mysqld: unknown variable 'innodb_additional_mem_pool_size=16M'
-sed -i 's/innodb_additional_mem_pool_size/#innodb_additional_mem_pool_size/g' /etc/my.cnf.d/my-innodb-heavy-4G.cnf  
+# sed -i 's/innodb_additional_mem_pool_size/#innodb_additional_mem_pool_size/g' /etc/my.cnf.d/my-innodb-heavy-4G.cnf  
+
+cd /etc/my.cnf.d
+mv my-innodb-heavy-4G.cnf my-innodb-heavy-4G.cnf.notuse
 ```
 
 - MariaDB 10.3 부팅시 자동 시작, 서비스 시작, 상태 확인
