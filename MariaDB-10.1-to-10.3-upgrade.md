@@ -38,6 +38,14 @@ cd /etc/my.cnf.d
 mv my-innodb-heavy-4G.cnf my-innodb-heavy-4G.cnf.notuse
 ```
 
+/etc/my.cnf.d/z-php79.cnf 파일을 열어, my-innodb-heavy-4G.cnf 에서 중요한 설정만 서버 환경에 맞게 재선언
+
+```
+[mysqld]
+server-id = 1
+log-bin=mysql-bin
+```
+
 - MariaDB 10.3 부팅시 자동 시작, 서비스 시작, 상태 확인
 
 ```
