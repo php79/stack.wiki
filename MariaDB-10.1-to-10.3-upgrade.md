@@ -28,7 +28,7 @@ sed -i 's/10.1/10.3/g' /etc/yum.repos.d/MariaDB.repo
 yum install MariaDB-server MariaDB-client MariaDB-common MariaDB-compat MariaDB-shared
 ```
 
-- 10.3 에서 호환되지 않는 설정 파일 제거
+- 10.3 에서 호환되지 않는 설정 파일은 사용되지 않도록, 파일명 변경
 
 ```
 # [ERROR] /usr/sbin/mysqld: unknown variable 'innodb_additional_mem_pool_size=16M'
