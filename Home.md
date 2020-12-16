@@ -20,6 +20,19 @@ cd /root/stack \
 && ./self-update.sh
 ```
 
+#### stack.conf 에 PHP74 설정이 없어서, PHP 7.4 가 잘못 설치된 경우 삭제 방법
+
+```
+yum erase php74*
+```
+
+```
+// stack.conf  에 추가하여, install.sh  실행시 설치되지 않도록 함
+
+PHP74=0
+```
+
+
 ### yum 업데이트시 주의사항
 
 -  yum update 를 통해 php-fpm 이 업데이트된 후, 기본 로그/세션 디렉토리가 apache 로 변경됩니다.
