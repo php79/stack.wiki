@@ -27,7 +27,7 @@ yum erase php74*
 ```
 
 ```
-// stack.conf  에 추가하여, install.sh  실행시 설치되지 않도록 함
+# stack.conf  에 추가하여, install.sh  실행시 설치되지 않도록 함
 
 PHP74=0
 ```
