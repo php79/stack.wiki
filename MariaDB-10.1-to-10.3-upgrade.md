@@ -20,6 +20,7 @@ rpm -qa|grep -i mariadb
 
 ```
 sed -i 's/10.1/10.3/g' /etc/yum.repos.d/MariaDB.repo
+yum clean all
 ```
 
 - 신규 MariaDB 10.3 설치
