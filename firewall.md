@@ -102,14 +102,17 @@ firewall-cmd --permanent --zone=public --add-rich-rule="rule family="ipv4" sourc
 
 ```
 # C class 전체
-firewall-cmd --permanent --zone=public --add-source=192.168.0.0/24
+firewall-cmd --permanent --zone=trusted --add-source=192.168.0.0/24
 
 # 1개 IP
-firewall-cmd --permanent --zone=public --add-source=192.168.0.200/32
+firewall-cmd --permanent --zone=trusted --add-source=192.168.0.200/32
 
 # 허용된 IP 삭제
-#firewall-cmd --permanent --zone=public --remove-source=192.168.0.200/32
+#firewall-cmd --permanent --zone=trusted --remove-source=192.168.0.200/32
 ```
+
+> 2022-05-27, 모든 포트를 허용하는 신뢰할 수 있는 IP 는 'public' 대신 'trusted' 존에 추가해야 합니다.
+> 만약 이미 public 존에 추가된 경우는 삭제후 trusted 존에 추가해주어야 합니다.
 
 - 서비스명으로 포트 허용
 
