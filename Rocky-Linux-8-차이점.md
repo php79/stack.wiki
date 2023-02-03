@@ -147,7 +147,7 @@ curl -LsS https://r.mariadb.com/downloads/mariadb_repo_setup | sudo bash -s -- -
   - https://github.com/php79/stack/issues/83
   - wget https://raw.githubusercontent.com/certbot/certbot/1.10.x/certbot-auto
 
-- Rocky 8 EPEL 에서 certbot 1.22 지우너
+- Rocky 8 EPEL 에서 certbot 1.22 지원
 
 ```
 # yum info certbot  
