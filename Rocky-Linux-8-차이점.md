@@ -72,7 +72,7 @@ php                               8.0                                   common [
 
 #### Nginx
 
-- AppStream 에서는 7.2 ~ 8.0 만 지원
+- AppStream 에서는 1.20 지원. 최신 1.22 미지원.
 
 ```
 # dnf module list nginx
