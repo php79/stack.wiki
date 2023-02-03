@@ -3,21 +3,21 @@
 
 #### OS 기본 설정
 
-- [x] OS 확인
+- OS 확인
 
 ```
 # cat /etc/rocky-release
 Rocky Linux release 8.7 (Green Obsidian)
 ```
 
-- [x] systemctl 동일.   $OS 대신 $SYSTEMCTL 로 변수로 service 와 구분 처리.
+- systemctl 동일.   $OS 대신 $SYSTEMCTL 로 변수로 service 와 구분 처리.
 
 - timedatectl 동일.
 
 - 표준 시간 동기화 : ntp -> chrony
   - RHEL 8 부터 ntp 미지원, 
   - https://access.redhat.com/documentation/ko-kr/red_hat_enterprise_linux/8/html/configuring_basic_system_settings/proc_migrating-to-chrony_using-chrony-to-configure-ntp
-  - [ ] 기본 설치되어 있으나, 비활성화 상태.  활성화 필요.
+  - 기본 설치되어 있으나, 비활성화 상태.  활성화 필요.
 
 ```
 # systemctl status chronyd
@@ -35,6 +35,13 @@ Rocky Linux release 8.7 (Green Obsidian)
 lrwxrwxrwx. 1 root root 5 10월  1 14:41 /usr/bin/yum -> dnf-3
 ```
 
+
+- glibc-gconv-extra 필수
+  - 8.7 은 기본 설치 확인.  
+  - 미설치된 경우, `iconv -l | grep -i kr` 명령으로 확인해보면 `EUC-KR` 등 한글이 지원안되어 PHP iconv 사용 등에서 한글이 깨지는 현상 발생.
+  - 오류 발생시 원인을 찾기 어려우므로 기본 init.sh 에서 설치시 포함하도록 함.
+
+
 #### PHP
 
 - AppStream 에서는 7.2 ~ 8.0 만 지원
@@ -49,7 +56,19 @@ php                               7.4                                   common [
 php                               8.0                                   common [d], devel, minimal                              PHP scripting language   
 ```
 
-- [ ] PHP 미설치 지원 필요.
+- [ ] PHP 미설치 지원 필요. https://github.com/php79/stack/issues/61
+
+
+- PHP 5.6 이상 지원으로 변경.  `PHP 5.3-8.2` -> PHP 5.6-8.2`
+  - PHP 5.3 등 컴파일 설치는 더 이상 어려우므로 제외.
+
+
+- PHP 5.6 이상 지원으로 변경.  ioncube-loader-install.sh
+  - `설치할 PHP 버전을 입력하세요.  53, 54, 55, 56, 70, 71(현재 미지원)`
+
+
+
+
 
 #### Nginx
 
@@ -122,5 +141,7 @@ curl -LsS https://r.mariadb.com/downloads/mariadb_repo_setup | sudo bash -s -- -
 
 
 #### Let's Encrypt
+
+
 
 
