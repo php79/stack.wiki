@@ -4,7 +4,7 @@
 
 
 
-## CentOS 7 + firewalld
+## CentOS 7, Rocky Linux 8 + firewalld
 
 
 ### 방화벽 실행 여부 
