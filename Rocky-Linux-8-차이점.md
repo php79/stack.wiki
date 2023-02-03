@@ -67,14 +67,15 @@ php                               8.0                                   common [
   - `설치할 PHP 버전을 입력하세요.  53, 54, 55, 56, 70, 71(현재 미지원)`
 
 
-- Rocky 8 에서 PHP 5.6, 7.0 기본값 차이
+- Rocky 8 에서 PHP 5.6, 7.0 php-fpm.d/www.conf 설정 차이
 
 
 ```
-# less /etc/opt/remi/php70/php-fpm.d/www.conf
-;security.limit_extensions = .php .php3 .php4 .php5 .php7
+# grep -P '^listen =|^security' /etc/opt/remi/php70/php-fpm.d/www.conf
 listen = /var/opt/remi/php70/run/php-fpm/www.sock
+;security.limit_extensions = .php .php3 .php4 .php5 .php7
 ```
+
 
 
 #### Nginx
