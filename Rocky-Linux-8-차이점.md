@@ -65,6 +65,12 @@ nginx                                   1.18                                    
 nginx                                   1.20                                          common [d]                                   nginx webserver    
 ```
 
+- centos8/rhel8 동일하나, nginx-release 패키지가 없어졌음.
+
+- 공식 가이드 참고하여 nginx.repo 생성하도록 함.
+  - http://nginx.org/en/linux_packages.html#RHEL  
+
+
 #### MariaDB
 
 - AppStream 에서는 10.6 LTS 미지원
