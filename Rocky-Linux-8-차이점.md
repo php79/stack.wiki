@@ -142,6 +142,35 @@ curl -LsS https://r.mariadb.com/downloads/mariadb_repo_setup | sudo bash -s -- -
 
 #### Let's Encrypt
 
+- 최초) https://dl.eff.org/certbot-auto 소스를 /usr/bin/ 아래로 다운로드하여 사용.
+- 2021.01 CentOS 7 에서 업데이트 중단으로.   1.10.1 버전으로 고정.
+  - https://github.com/php79/stack/issues/83
+  - wget https://raw.githubusercontent.com/certbot/certbot/1.10.x/certbot-auto
 
+- Rocky 8 EPEL 에서 certbot 1.22 지우너
+
+```
+# yum info certbot  
+소스         : certbot-1.22.0-1.el8.src.rpm
+레포지터리   : epel
+```
+
+```
+# yum install certbot
+
+# rpm -ql certbot
+# ll /usr/bin/certbot /usr/bin/letsencrypt 
+lrwxrwxrwx. 1 root root 18 12월 12  2021 /usr/bin/certbot -> /usr/bin/certbot-3
+lrwxrwxrwx. 1 root root 16 12월 12  2021 /usr/bin/letsencrypt -> /usr/bin/certbot
+
+# rpm -ql python3-certbot
+/usr/bin/certbot-3
+
+# certbot --version
+certbot 1.22.0
+
+## 기존 certbot-auto 명령 호환용 링크 생성
+# ln -s /usr/bin/certbot-3 /usr/bin/certbot-auto
+```
 
 
