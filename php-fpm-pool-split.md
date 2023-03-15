@@ -24,12 +24,14 @@ php 버전 당 기본 www pool 만 제공중.
 
 ### 개선 방식
 
-- 사이트 단위로 php fpm pool 이 생성됨.
+> 사이트 단위로 php fpm pool 이 생성 필요.
+
+- PHP 7.0 의 경우, /etc/opt/remi/php70/php-fpm.d/ 디렉토리에서 기본 www.conf 를 복사하여 site1.conf 생성
 
 ```
 [site1]
 
-;listen = 127.0.0.1:9053
+;listen = 127.0.0.1:9070
 listen = /var/run/php-fpm/site1.sock
 listen.owner = nobody
 listen.group = nobody
@@ -38,6 +40,18 @@ php_admin_value[session.save_path] = /home/site1/session
 php_admin_value[open_basedir] = /home/site1
 php_admin_value[error_log] = /home/site1/logs/php-fpm-error.log
 ```
+
+- Nginx 사이트 설정에서 $APP_BACKEND 부분 변경.  /etc/nginx/conf.d/site1.conf
+
+```
+upstream site1_backend {
+    server unix:/var/run/php-fpm/site1.sock;
+}
+server {
+    #set $APP_BACKEND php70_backend;
+    set $APP_BACKEND site1_backend;
+```
+
 
 #### 장점
 
