@@ -2,7 +2,7 @@
 
 Nginx, PHP, MariaDB 없이 필수 패키지만 설치하는 명령입니다.   
 
-Oracle/Backup/다른 NPM 이외 서비스 구성시 사용할 수 있습니다.
+Oracle, Backup, Java 등 NPM 이외의 다른 서비스 구성시 사용할 수 있습니다.
 
 
 ```sh
