@@ -1,6 +1,8 @@
 # php79 stack 개발 위키
 
-### [변경 내역](https://github.com/php79/stack/blob/master/CHANGELOG.md)
+> [변경 내역(CHANGELOG)](https://github.com/php79/stack/blob/master/CHANGELOG.md)
+
+### [최소 설치 가이드 (필수 패키지만 설치)](install-minimal)
 
 ### [Let's Encrypt - 무료 SSL 인증서 발급 안내](letsencrypt)
 
