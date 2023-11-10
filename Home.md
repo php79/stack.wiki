@@ -2,7 +2,10 @@
 
 > [변경 내역(CHANGELOG)](https://github.com/php79/stack/blob/master/CHANGELOG.md)
 
-### [최소 설치 가이드 (필수 패키지만 설치)](install-minimal)
+### 최초 설치 가이드
+
+- 23.11.10 [최소 설치 가이드 (필수 패키지만 설치)](install-minimal)
+- 23.11.10 [MegaRAID 상태 확인 설치](install-mega-status)
 
 ### [Let's Encrypt - 무료 SSL 인증서 발급 안내](letsencrypt)
 
