@@ -12,11 +12,16 @@
 ### [PHP 7.1 설치 안내](php-71-install)
 > PHP 7.2, 7.3 도 동일하며 문서내에 버전명만 바꿔서 생각하시면 됩니다.
 
-### [MariaDB 10.1 -> 10.3 upgrade](MariaDB-10.1-to-10.3-upgrade)
-
 ### [방화벽 설정 안내](firewall)
 
-### stack 업데이트 안내
+### 업데이트 안내
+
+#### MariaDB
+
+- [MariaDB 10.6 -> 10.11 upgrade](MariaDB-10.6-to-10.11-upgrade)
+- [MariaDB 10.1 -> 10.3 upgrade](MariaDB-10.1-to-10.3-upgrade)
+
+#### stack 소스 업데이트
 
 - stack 소스를 최신으로 업데이트합니다.
 
@@ -38,7 +43,7 @@ PHP74=0
 ```
 
 
-### yum 업데이트시 주의사항
+#### yum 업데이트시 주의사항
 
 -  yum update 를 통해 php-fpm 이 업데이트된 후, 기본 로그/세션 디렉토리가 apache 로 변경됩니다.
 
