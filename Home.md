@@ -6,6 +6,7 @@
 
 - 23.11.10 [최소 설치 가이드 (필수 패키지만 설치)](install-minimal)
 - 23.11.10 [MegaRAID 상태 확인 설치](install-mega-status)
+- 24.09.26 [MariaDB yum 저장소 오류시 아카이빙 주소로 변경하는 방법](https://github.com/php79/stack/issues/106#issuecomment-2375894669)
 
 ### [Let's Encrypt - 무료 SSL 인증서 발급 안내](letsencrypt)
 
