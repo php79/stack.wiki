@@ -10,12 +10,14 @@
 
 ### [Let's Encrypt - 무료 SSL 인증서 발급 안내](letsencrypt)
 
-### [PHP 7.1 설치 안내](php-71-install)
+### [PHP 버전 추가 설치 안내](php-71-install)
 > PHP 7.2, 7.3 도 동일하며 문서내에 버전명만 바꿔서 생각하시면 됩니다.
 
 ### [방화벽 설정 안내](firewall)
 
 ### 업데이트 안내
+
+- 24.11.17 [Nginx 1.25.1 이상 업데이트후, http2 설정 경고 대응](https://github.com/php79/stack/issues/110)
 
 #### MariaDB
 
